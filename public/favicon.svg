@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Background circle -->
+  <circle cx="32" cy="32" r="30" fill="#4F46E5" />
+
+  <!-- Grid lines (subtle) -->
+  <line x1="14" y1="50" x2="50" y2="50" stroke="#818CF8" stroke-width="1" opacity="0.5"/>
+  <line x1="14" y1="50" x2="14" y2="14" stroke="#818CF8" stroke-width="1" opacity="0.5"/>
+
+  <!-- Supply curve (upward sloping) - green -->
+  <path d="M 16 46 Q 28 38 44 18" stroke="#34D399" stroke-width="3" fill="none" stroke-linecap="round"/>
+
+  <!-- Demand curve (downward sloping) - blue -->
+  <path d="M 16 18 Q 28 28 44 46" stroke="#60A5FA" stroke-width="3" fill="none" stroke-linecap="round"/>
+
+  <!-- Equilibrium point -->
+  <circle cx="30" cy="32" r="4" fill="#FBBF24" stroke="#FFF" stroke-width="1.5"/>
+
+  <!-- S label -->
+  <text x="46" y="20" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#34D399">S</text>
+
+  <!-- D label -->
+  <text x="46" y="48" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#60A5FA">D</text>
+</svg>
